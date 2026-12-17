@@ -1,0 +1,17 @@
+secrets.h
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+node_modules/
+dist/
+build/
+.pio/
+.vscode/
+*.bin
+*.elf
+*.docx
+*.zip
+.DS_Store
+Thumbs.db
